@@ -56,5 +56,4 @@ lab10_php_oop/
 5. Uji validasi: kosongkan judul/isi, pastikan pesan error muncul tanpa menghapus input.
 6. Akses `/lab10_php_oop/admin/rahasia` dan `/lab10_php_oop/artikel/xyz` -> harus 404.
 
-## Kendala dan solusi
-(Isi dengan kendala yang Anda alami selama praktikum beserta solusinya.)
+
